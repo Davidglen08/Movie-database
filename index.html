@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DavidMovies</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🎬 DavidMovies</h1>
+    </header>
+
+    <main>
+        <!-- Søk -->
+        <section class="search-section">
+            <input type="text" id="word-input" placeholder="Enter movie name...">
+            <button id="searchBtn">Search</button>
+        </section>
+
+        <!-- Film info -->
+        <section class="movie-container">
+            <div class="movie-card">
+                <img id="movie-poster" src="" alt="" value="Poster">
+                <div class="movie-info">
+                    <h2 id="movie-title"></h2> <br>
+                    <p id="movie-runtime"></p><br>
+                    <p id="movie-year"></p> <br>
+                    <p id="movie-rated"></p><br>
+                    <p id="movie-genre"></p><br>
+                    <p id="movie-actors"></p><br>
+                    <p id="movie-director"></p><br>
+                    <p id="movie-description"></p><br>
+                </div>
+            </div>
+        </section>
+
+        <!-- Anbefalinger -->
+        <section class="recommendations">
+            <h1>Recommended Movies</h1>
+            <div id="recommended-list">
+                <h2 id="rcmdTitle1"></h2> <br>
+                <img id="rcmdImg1" src="" alt="" value="Poster"> <br>
+                <p id="besikrivelse"></p> <br>
+
+            </div>
+        </section>
+    </main>
+
+    <script src="./index.js"></script>
+</body>
+
+</html>

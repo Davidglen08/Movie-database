@@ -1,0 +1,125 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #121212;
+    color: white;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 20px;
+    background-color: #2a1b3d;
+}
+
+/* Search */
+.search-section {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 20px;
+}
+
+#word-input {
+    padding: 10px;
+    width: 250px;
+    border-radius: 5px;
+    border: none;
+}
+
+#searchBtn {
+    padding: 10px 15px;
+    border: none;
+    background-color: #8a2be2;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#searchBtn:hover {
+    background-color: #6a1bbf;
+}
+
+/* Status */
+#status-message {
+    text-align: center;
+    margin: 10px;
+    color: #bb86fc;
+}
+
+/* Movie Card */
+.movie-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.movie-card {
+    display: flex;
+    background-color: #1f1f2e;
+    border-radius: 10px;
+    overflow: hidden;
+    max-width: 700px;
+    box-shadow: 0 0 10px rgba(138, 43, 226, 0.3);
+}
+
+.movie-card img {
+    width: 200px;
+    object-fit: cover;
+}
+
+.movie-info {
+    padding: 15px;
+}
+
+.movie-info h2 {
+    margin-bottom: 10px;
+}
+
+.movie-info p {
+    margin: 5px 0;
+}
+
+/* Recommendations */
+.recommendations {
+    margin: 40px;
+    text-align: center;
+}
+
+#recommended-list {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.rec-card {
+    text-align: center;
+    max-width: 150px;
+}
+
+.rec-card img {
+    width: 150px;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.rec-card img:hover {
+    transform: scale(1.05);
+}
+
+.rec-card p {
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .movie-card {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .movie-card img {
+        width: 100%;
+    }}
